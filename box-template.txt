@@ -1,0 +1,43 @@
+/- All labels are zero-based. Data declarations are generated from box.json and candidate70.txt. -/
+import Mathlib.Data.Fintype.EquivFin
+namespace DomainBox
+abbrev L := Fin 70
+-- DATA
+def bit (arr : Array Nat) (i j : L) := (arr[i.val]!).testBit j.val
+set_option maxRecDepth 200000
+set_option maxHeartbeats 20000000
+private theorem masks : ∀ a i : L, bit dom a i = true →
+    (rows[a.val]! ||| inc[i.val]!) = inc[i.val]! ∧
+    (rows[i.val]! ||| out[a.val]!) = out[a.val]! := by decide +kernel
+private theorem monotone (x y : Nat) (h : x ||| y = y) (k : Nat) (hx : x.testBit k = true) :
+    y.testBit k = true := by
+  have v := congrArg (fun n : Nat => n.testBit k) h
+  simpa [Nat.testBit_or,hx] using v.symm
+private theorem missing : ∀ j k : L, ∃ i : L, bit rows i j = true ∧ bit inc i k = false := by decide +kernel
+private theorem gap : ∀ b k : L, ∃ i : L, bit rows i center = true ∧ bit inc i k = false ∧ bit out i b = false := by decide +kernel
+def Step (f g : L → L) (P : L → L → Prop) (i j : L) : Prop :=
+  (∃ a, f a = i ∧ P a j) ∨ (∃ b, g b = j ∧ P i b)
+theorem impossible (f g : L → L) (inBox : ∀ a, bit dom a (f a) = true) :
+    ¬ ∃ P, ∀ i j, bit rows i j = true ↔ Step f g P i j := by
+  rintro ⟨P,h⟩
+  have cover (i j : L) (hit : bit rows i j = true) :
+      bit inc i (g j) = true ∨ ∃ b, g b = j ∧ bit out i b = true := by
+    rcases (h _ _).1 hit with ⟨a,e,z⟩|⟨b,e,z⟩
+    · subst i
+      exact Or.inl (monotone _ _ (masks a _ (inBox a)).1 _ ((h _ _).2 (Or.inr ⟨j,rfl,z⟩)))
+    · exact Or.inr ⟨b,e,monotone _ _ (masks i _ (inBox i)).2 _ ((h _ _).2 (Or.inl ⟨i,rfl,z⟩))⟩
+  have onto : Function.Surjective g := by
+    intro j
+    obtain ⟨i,hit,no⟩ := missing j (g j)
+    rcases cover i j hit with w|⟨b,e,_⟩
+    · simp [no] at w
+    · exact ⟨b,e⟩
+  obtain ⟨b,e⟩ := onto center
+  obtain ⟨i,hit,no,absent⟩ := gap b (g center)
+  rcases cover i center hit with w|⟨a,ea,w⟩
+  · simp [no] at w
+  · have same := (Finite.injective_iff_surjective.mpr onto) (ea.trans e.symm)
+    subst a
+    simp [absent] at w
+#print axioms impossible
+end DomainBox
