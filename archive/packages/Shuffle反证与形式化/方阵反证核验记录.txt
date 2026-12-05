@@ -1,0 +1,22 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+ShuffleObstruction.lean exit 0
+'ShuffleObstruction.lastLetter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShuffleObstruction.companionIff' depends on axioms: [propext, Quot.sound]
+'ShuffleObstruction.missingRow' does not depend on any axioms
+'ShuffleObstruction.smallMove' does not depend on any axioms
+'ShuffleObstruction.tripleTest' does not depend on any axioms
+ShuffleFiniteCount.lean exit 0
+'ShuffleFiniteCount.packNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShuffleFiniteCount.badFiberCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShuffleFiniteCount.packInjections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShuffleFiniteCount.forbiddenProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShuffleFiniteCount.spoiledFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShuffleFiniteCount.movedSmallFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShuffleFiniteCount.exposedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShuffleFiniteCount.heavyRowCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShuffleFiniteCount.rarePatternCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+SHA-256
+B9478D34DA2947908B4F5A8C35596D4BCCADB00E7A264E6B0E639A7D2D1797D3  ShuffleObstruction.lean
+9D2CC8EDC9B0E1CDA5A966E75F5137195E03ACCB6AC555C072C4B68CE4BAD5CA  ShuffleFiniteCount.lean
+EB5941B7729502EAA2001AE526C09393951380B5972C8883C3295EB16A2679F9  方阵Shuffle猜想的概率反证.txt

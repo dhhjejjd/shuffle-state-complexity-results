@@ -1,0 +1,19 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ShuffleFullRow.lean and ShuffleRigidCore.lean: import Std
+ShuffleBlockPacking.lean: mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Each of the three source checks exited with status 0.
+'ShuffleSecond.fullRowReach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShuffleSecond.cleanSlice' does not depend on any axioms
+'ShuffleSecond.rowRelEdge' depends on axioms: [propext]
+'ShuffleRigidCore.maximal' depends on axioms: [propext, Quot.sound]
+'ShuffleRigidCore.antichains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShuffleRigidCore.asymmetric' depends on axioms: [propext, Quot.sound]
+'ShuffleRigidCore.oneAxis' depends on axioms: [propext, Quot.sound]
+'ShuffleBlockPacking.packBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShuffleBlockPacking.packSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+SHA-256
+DC671500B3E8BBF682814BD02A7FF89E6B4E5CF7835DBAFC4DFB76BB2B498A05  刚性核心末字母命题的否证.txt
+29E6755D881097486B9B21E7AD9C46D4DCD9B81CFAF87A34F2F5A130D2EF1F2B  Shuffle二阶渐近定理.txt
+5AE17C41E76B07F8038B582B9F8524D2F35C0A7D61E894D6FA67783DA47ACE87  ShuffleRigidCore.lean
+10B1D7C49A294A791FADF2F1E95DA382030AA538645F0CED827DC26DAC8BA288  ShuffleFullRow.lean
+2A6908851BAB98B565D3208ECB152BAE24DE281606B35A2CA461152A43DC5AE3  ShuffleBlockPacking.lean

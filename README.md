@@ -1,4 +1,17 @@
-# 一个无须预定行箭头的末字母障碍
+# 正规语言交错的状态复杂度
+
+这里收录固定行数的可达性证明、方阵的概率计数，以及具体矩阵的末字母分析。70 阶候选已经逐格给出；它是否不可达仍待证明。
+
+| 主题 | 材料 |
+|---|---|
+| 六行、7×7、7×8 | [六行重建证明](archive/packages/shuffle_six_rebuilt/) · [六行独立审查](archive/packages/shuffle_six_audit/) · [7×7](archive/packages/shuffle_7x7_proof/) · [7×8](archive/packages/shuffle_7x8_proof/) |
+| 宽度归约、渐近界与概率存在性 | [历次研究稿与程序](archive/manuscripts/) · [70 阶概率计数](archive/packages/shuffle-threshold-70/) |
+| 显式候选与订正 | [70 阶位表和刚性证明](archive/packages/shuffle70-explicit-candidate/) · [506 阶候选的可达性证明](archive/packages/shuffle506-reachability/) |
+| 70 阶末字母 | [纤维分拆](archive/packages/shuffle70-fiber-gluing/) · [安全覆盖](archive/packages/shuffle70-safe-cuts/) · [循环覆盖](archive/packages/shuffle70-cycle-cover/) · [路径一致性](archive/packages/shuffle70-path-consistency/) |
+
+[归档说明与核验范围](archive/README.md)。下面是本次公开的逐行允许集定理。
+
+## 一个无须预定行箭头的末字母障碍
 
 Brzozowski 等给出了正规语言交错运算的状态复杂度上界，并把一般紧性问题归约为可达性。Caron、Luque 和 Patrou 给出了组合重述。本记录研究同一模型下的具体 70 阶位表。此表从初始单格不可达，仍是待证命题。[原始论文](https://arxiv.org/abs/1512.01187) · [组合重述](https://arxiv.org/abs/1905.08120)
 

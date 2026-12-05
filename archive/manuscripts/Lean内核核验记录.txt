@@ -1,0 +1,24 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Exit code 0
+SHA256 1FE0A38B81A3FBF4C5E2BC2D1C49518A8481D7CA5B2B22648C6369D52AD558CA
+Command: lean +leanprover/lean4:v4.33.1 ShuffleGlobal.lean
+'Shuffle.cloneBound' depends on axioms: [propext, Quot.sound]
+'Shuffle.pointsOfPath' depends on axioms: [propext, Quot.sound]
+'Shuffle.reduction4' depends on axioms: [propext, Quot.sound]
+'Shuffle.stagingStep' depends on axioms: [propext, Quot.sound]
+'Shuffle.stagedFunctional' does not depend on any axioms
+'Shuffle.stagingLegal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.diagPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.fillPartial' depends on axioms: [propext, Quot.sound]
+'Shuffle.anyDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.fullColumnCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.eraseRectangle' depends on axioms: [propext, Quot.sound]
+'Shuffle.toTop' depends on axioms: [propext, Quot.sound]
+'Shuffle.terminalClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.resetCross' depends on axioms: [propext, Quot.sound]
+'Shuffle.universalFromNonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.antichainClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.rigidIdealClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shuffle.safeTest' depends on axioms: [propext, Quot.sound]
+'Shuffle.rigidFix' depends on axioms: [Quot.sound]
+'Shuffle.coreDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
